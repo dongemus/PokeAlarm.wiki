@@ -25,8 +25,8 @@ You add alarms to the PokeAlarm alarm configuration file, which is `alarms.json`
 
 `alarms.json` is where:
 
-1. Alarms are enable/disabled
-2. Notification messages for each alarm are customized
+1. Alarms are enabled/disabled
+2. Notification messages for each messaging service are customized
 
 The alarm configuration file follows the JSON format and has six sections:
 
@@ -89,7 +89,7 @@ Alarms are represented as a list of JSON Objects, inside an array labeled alarms
 ]
 ```
 
-Each alarm requires some sort of API key or URL so that PokeAlarm can gain permissions to post.  Visit the wiki page of the service you are setting up to make sure you have the proper config.
+Each alarm requires some sort of API key or URL so that PokeAlarm can gain permissions to post.  Visit the wiki page of the messaging service you are setting up to make sure you have the proper config.
 
 Each alarm setting runs independent of the other alarms, so changes to one alarm do not affect the others (even if they are of the same type).
 
