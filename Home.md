@@ -21,7 +21,7 @@ We currently support the following services:
 
 ## What exactly is PokeAlarm?
 
-PokeAlarm is a lightweight webserver designed to receive POST requests from your local RocketMap server. It sorts through these request and send your a message via your favorite message service.  This could be either a tweet when a rare pokemon spawning down the street, a Telegram message letting you know a lured pokestop only a few minutes away, or a Pushbullet notification letting you know your team's gym has fallen.
+PokeAlarm is a lightweight webserver designed to receive POST requests from your local RocketMap server. It sorts through these request and send your a message via your favorite message service.  This could be either a tweet when a rare pokemon is spawning down the street, a Telegram message letting you know of a lured pokestop only a few minutes away, a Discord post about a nearby raid starting, or a Pushbullet notification letting you know your team's gym has fallen.
 
 ## Support
 
@@ -55,10 +55,10 @@ If you are experiencing issues with the alarm or would like to see new features,
 
 #### Can I run multiple simultaneous alarms services?
 
-* Yes. You may configure as few or as many simultaneous alarm services in `alarms.json` like Twitter, Discord and Telegram.  Visit the Alarm Configuation wiki for more details.
+* Yes. You may configure as few or as many simultaneous alarm services in `alarms.json` like Twitter, Discord and Telegram.  Visit the [**Alarm**](https://github.com/kvangent/PokeAlarm/wiki/Alarms) Configuration wiki for more details.
 
 Alternatively, you can run RocketMap with multiple webhooks and have multiple instances of PokeAlarm, each assigned to a different `http://<host>:<port>`, e.g., `http://127.0.0.1:4000`, `http://127.0.0.1:4001`.
 
 #### I'm having issues with setting a location. It is not showing distance, maps are not showing up, walking directions, etc.
 
-* Ensure you have a Google Maps API key with all the necessary APIs enabled. Visit the Google Maps API Key wiki on how to test your key and more details.
+* Ensure you have a Google Maps API key with all the necessary APIs enabled. Visit the [**Google Maps API Key**](https://github.com/kvangent/PokeAlarm/wiki/Google-Maps-API-Key) wiki on how to test your key and more details.
